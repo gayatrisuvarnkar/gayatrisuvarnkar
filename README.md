@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Gayatri Suvarnkar</h1>
-<h3 align="center">A recent Graduate aspiring to kickstart a career in SOftware Industry. A passionate .NET Developer from India</h3>
+<h3 align="center">A recent Graduate aspiring to kickstart a career in Software Industry. A passionate .NET Developer from India</h3>
 
 
 <img align="right" alt="code" width="400" src="https://i.pinimg.com/originals/e7/26/c7/e726c74ac081eed50feee1433d12c998.gif">
@@ -11,7 +11,7 @@
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 - 🔭 I’m currently working on **.NET Developer**
-- i like to explore new develop software solution and hacks.<br>
+- i like to explore new develop Software solution and hacks.<br>
 - 🌱 I’m currently Studying  **C#**<br>
 - 📫 I'm on track for learning more about PYTHON<br>
 - 👨‍💻 All of my projects are available at [www.linkedin.com/in/gayatri-suwarnkar](www.linkedin.com/in/gayatri-suwarnkar)
